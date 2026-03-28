@@ -1,0 +1,4 @@
+This directory is for raw CSV data files.
+- sales_data.csv
+- product_data.csv
+- customer_data.csv
